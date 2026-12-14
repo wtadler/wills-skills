@@ -2,7 +2,7 @@
   "upstreams": [
     {
       "url": "https://github.com/obra/superpowers",
-      "lastChecked": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "lastChecked": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "paths": [
         "skills/test-driven-development", "skills/verification-before-completion", "skills/using-git-worktrees",
         "skills/brainstorming", "skills/writing-plans", "skills/finishing-a-development-branch",
@@ -11,7 +11,7 @@
     },
     {
       "url": "https://github.com/mattpocock/skills",
-      "lastChecked": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "lastChecked": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "paths": [
         "skills/productivity/grilling", "skills/engineering/domain-modeling", "skills/engineering/research",
         "skills/engineering/code-review", "skills/engineering/tdd", "skills/engineering/to-spec", "skills/engineering/to-tickets"
